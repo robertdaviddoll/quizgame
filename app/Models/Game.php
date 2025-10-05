@@ -18,6 +18,7 @@ class Game extends Model
         'user_id', 
         'code', 
         'status', 
+        'user_count', 
     ];
 
     /**

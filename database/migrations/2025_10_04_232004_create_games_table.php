@@ -16,6 +16,7 @@ return new class extends Migration
             $table->integer('user_id');
             $table->string('code');
             $table->enum('status', ['Created', 'Started', 'Finished']);
+            $table->integer('user_count');
             $table->timestamps();
         });
     }

@@ -21,6 +21,7 @@ class GameFactory extends Factory
             'user_id' => 0,
             'code' => Str::upper(Str::random(5)),
             'status' => fake()->randomElement(['Created', 'Started', 'Finished']),
+            'user_count' => 0,
         ];
     }
 }
