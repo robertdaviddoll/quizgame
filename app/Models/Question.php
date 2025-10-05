@@ -18,4 +18,12 @@ class Question extends Model
         'question_category_id', 
         'question', 
     ];
+
+    /**
+     * Set up the HasMany relationship with the question answers model
+     */
+    public function answers()
+    {
+        return $this->hasMany(QuestionAnswer::class, 'question_id', 'id');
+    }
 }
