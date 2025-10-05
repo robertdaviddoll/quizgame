@@ -14,6 +14,7 @@ return new class extends Migration
         Schema::create('question_answers', function (Blueprint $table) {
             $table->id();
             $table->integer('question_id');
+            $table->string('correct');
             $table->string('answer');
             $table->timestamps();
         });

@@ -17,5 +17,6 @@ class QuestionAnswerFactory extends Model
     protected $fillable = [
         'question_id', 
         'answer', 
+        'correct',
     ];
 }

@@ -19,6 +19,7 @@ class QuestionAnswerFactory extends Factory
         return [
             'question_id' => 0,
             'answer' => '', 
+            'correct' => 0,
         ];
     }
 }
