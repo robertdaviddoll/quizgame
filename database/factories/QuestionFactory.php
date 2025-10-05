@@ -17,6 +17,7 @@ class QuestionFactory extends Factory
     public function definition(): array
     {
         return [
+            'question_category_id' => '',
             'question' => '',
         ];
     }
