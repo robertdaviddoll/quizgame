@@ -17,6 +17,7 @@ class GameQuestion extends Model
     protected $fillable = [
             'game_id', 
             'question_id', 
+            'answer_count', 
     ];
 
 }

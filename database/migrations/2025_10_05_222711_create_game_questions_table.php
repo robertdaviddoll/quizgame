@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->integer('game_id');
             $table->integer('question_id');
+            $table->integer('answer_count');
             $table->timestamps();
         });
     }
