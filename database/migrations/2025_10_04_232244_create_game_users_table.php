@@ -15,6 +15,7 @@ return new class extends Migration
             $table->id();
             $table->integer('game_id');
             $table->integer('user_id');
+            $table->tinyInteger('ready')->unsigned();
             $table->timestamps();
         });
     }

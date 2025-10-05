@@ -19,6 +19,7 @@ class GameUserFactory extends Factory
         return [
             'game_id' => 0,
             'user_id' => 0,
+            'ready' => 0,
         ];
     }
 }

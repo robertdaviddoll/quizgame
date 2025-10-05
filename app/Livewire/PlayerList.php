@@ -22,7 +22,7 @@ class PlayerList extends Component
         return view('livewire.player-list', [
             'id' => $this->id, 
             'game' => $this->game, 
-            'users' => Game::find($this->id)->users, 
+            'game_users' => Game::find($this->id)->users, 
         ]);
     }
 }

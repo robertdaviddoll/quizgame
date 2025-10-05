@@ -17,5 +17,6 @@ class GameUser extends Model
     protected $fillable = [
         'game_id', 
         'user_id', 
+        'ready', 
     ];
 }
