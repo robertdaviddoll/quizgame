@@ -18,7 +18,14 @@ class GameQuestion extends Model
             'game_id', 
             'user_id', 
             'question_id', 
-            'answer_count', 
     ];
+
+    /**
+     * Set up the HasMany relationship with the game answers model
+     */
+    public function answers()
+    {
+        return $this->hasMany(GameAnswer::class, 'question_id', 'id');
+    }
 
 }

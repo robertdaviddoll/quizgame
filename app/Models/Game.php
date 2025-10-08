@@ -29,4 +29,20 @@ class Game extends Model
         return $this->belongsToMany(User::class, 'game_users', 'game_id', 'user_id')
             ->withPivot('ready');
     }
+
+    /**
+     * Set up the HasMany relationship with the game questions model
+     */
+    public function questions()
+    {
+        return $this->belongsToMany(Question::class, 'game_questions', 'game_id', 'question_id');
+    }
+
+    /**
+     * Set up the HasMany relationship with the game answers model
+     */
+    public function answers()
+    {
+        return $this->hasMany(GameAnswer::class, 'question_id', 'id');
+    }
 }
